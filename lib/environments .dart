@@ -15,7 +15,7 @@ abstract class AppEnvironments {
 
     title = "CTS";
     baseurl = "http://43.248.56.60:44379/"; //ctc
-    version = '1.0.0';
+    version = '1.0.7';
     dashBordList = [
       'quickDocket',
       // 'gcn',
